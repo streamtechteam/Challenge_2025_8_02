@@ -1,0 +1,84 @@
+💻 OOP Challenge in JavaScript: Turn-Based RPG Combat System
+🎯 Objective:
+
+Build a modular, object-oriented turn-based battle system for a simple RPG game using JavaScript. Apply all four core OOP principles: Encapsulation, Abstraction, Inheritance, and Polymorphism.
+📐 Requirements:
+1. Character (Base Class)
+
+    Properties:
+
+        name
+
+        health
+
+        attackPower
+
+        defense
+
+    Methods:
+
+        attack(target)
+
+        takeDamage(amount)
+
+        isAlive()
+
+2. Player (Extends Character)
+
+    Can use items during battle: useItem(item)
+
+    Might include inventory, XP, and leveling (optional for extra challenge)
+
+3. Enemy (Extends Character)
+
+    Base class for all enemy types
+
+    You should then create separate subclasses for different enemy types:
+
+        Goblin, Orc, Dragon, etc.
+
+        Each has different stats and optionally unique behavior in their attack() methods
+
+4. Item Class
+
+    Properties:
+
+        name
+
+        effectType (heal, boostAttack, etc.)
+
+        effectValue
+
+    Method: apply(target) — modifies the target’s stats
+
+5. Battle Class
+
+    Manages a turn-based fight between a Player and an Enemy
+
+    On each turn:
+
+        Player chooses to attack or use an item
+
+        Enemy automatically attacks
+
+    Ends when one character's isAlive() returns false
+
+🧠 OOP Principles Breakdown:
+Principle	How to Apply
+Abstraction	Hide internal calculations in methods like attack() and takeDamage()
+Encapsulation	Keep internal states private or protected
+Inheritance	Use Character as a parent for Player and Enemy
+Polymorphism	Override attack() in specific enemy types (e.g. Dragon)
+🔥 Extra Challenges (Optional but Impressive):
+
+    Implement XP and leveling system for the player
+
+    Add an AI decision system for enemies (e.g. retreat if low on health)
+
+    Add special abilities and status effects (like poison, burn)
+
+    Add a Battle log system (console or UI)
+
+    Export/import battle data using JSON
+
+    Design a Factory pattern to generate enemies dynamicall
